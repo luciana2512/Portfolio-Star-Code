@@ -1,7 +1,7 @@
 function App() {
   return (
     <main>
-      <h1>Portfolio Star Code</h1>
+      <h1>Portfolio <span className="brand">Star Code</span></h1>
       <p>Construyendo cosas pequeñas hoy para llegar a las estrellas mañana.</p>
     </main>
   )
