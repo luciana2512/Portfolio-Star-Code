@@ -1,0 +1,19 @@
+# Variables de entorno (contraseñas, claves) — NUNCA se suben
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Node / React
+node_modules/
+dist/
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/settings.json
