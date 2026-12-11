@@ -10,15 +10,15 @@
   --color-border: #E8D5DF;
 
   /* ===== Colores de marca ===== */
-  --color-primary: #E880A9;
-  --color-primary-hover: #D96D98;
-  --color-on-primary: #FFFFFF;
-  --color-accent: #E86D9D;
+  --color-primary: #C2417A;
+  --color-primary-hover: #A8336A;
+  --color-on-primary: #362541;
+  --color-accent: #D6548A;
   --color-lavender: #CFC8EE;
 
   /* ===== Texto ===== */
   --color-text: #362541;
-  --color-text-muted: #786B78;
+  --color-text-muted: #6B5E6B;
 
   /* ===== Tablero de la comunidad ===== */
   --color-cork: #F4C1A6;
@@ -43,7 +43,6 @@
   /* ===== Colores complementarios ===== */
   --color-sage: #B8C9A5;
   --color-sky: #B9D8E9;
-  --color-white: #FFFAFC;
 
   /* ===== Tipografía ===== */
   --font-heading: 'DM Serif Display', serif;
