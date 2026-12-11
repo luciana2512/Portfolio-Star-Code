@@ -1,35 +1,60 @@
+
 :root {
-  /* ===== Colores base ===== */
-  --color-bg: #0B1020;
-  --color-surface: #141B2D;
-  --color-surface-hover: #1A2238;
-  --color-border: #232C45;
+  /* ===== Fondo ===== */
+  --color-bg: #FCEFF1;
+  --color-bg-alt: #E5DCF0;
 
-  --color-primary: #7C5CFF;
-  --color-primary-hover: #6A4AF0;
-  --color-accent: #22D3EE;
+  /* ===== Superficies (tarjetas) ===== */
+  --color-surface: rgba(255, 255, 255, 0.6);
+  --color-surface-solid: #FFFAFC;
+  --color-border: #E8D5DF;
 
-  --color-text: #E6E9F2;
-  --color-text-muted: #8B93AB;
+  /* ===== Colores de marca ===== */
+  --color-primary: #E880A9;
+  --color-primary-hover: #D96D98;
+  --color-on-primary: #FFFFFF;
+  --color-accent: #E86D9D;
+  --color-lavender: #CFC8EE;
 
-  /* ===== Post-its del muro ===== */
-  --note-yellow: #FDE68A;
-  --note-pink: #F9A8D4;
-  --note-green: #86EFAC;
-  --note-blue: #93C5FD;
-  --note-purple: #C4B5FD;
-  --note-text: #1F2937;
+  /* ===== Texto ===== */
+  --color-text: #362541;
+  --color-text-muted: #786B78;
+
+  /* ===== Tablero de la comunidad ===== */
+  --color-cork: #F4C1A6;
+  --note-pink: #FBC2D8;
+  --note-yellow: #FDE6B8;
+  --note-green: #DCE1C2;
+  --note-lilac: #E7CEF4;
+  --note-blue: #D6DBF4;
+  --note-text: #3A2E3F;
+
+  /* ===== Degradados ===== */
+  --gradient-bg: linear-gradient(
+    120deg, #FCEFF1, #F7DAE8, #E5DCF0
+  );
+  --gradient-primary: linear-gradient(
+    120deg, #FBC2D8, #E880A9, #E7CEF4
+  );
+  --gradient-celestial: linear-gradient(
+    120deg, #B9D8E9, #CFC8EE, #DCE1C2
+  );
+
+  /* ===== Colores complementarios ===== */
+  --color-sage: #B8C9A5;
+  --color-sky: #B9D8E9;
+  --color-white: #FFFAFC;
 
   /* ===== Tipografía ===== */
-  --font-heading: 'Space Grotesk', sans-serif;
+  --font-heading: 'DM Serif Display', serif;
   --font-body: 'Inter', sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
 
   --fs-sm: 0.875rem;
   --fs-base: 1rem;
   --fs-lg: 1.25rem;
-  --fs-xl: 2rem;
-  --fs-hero: clamp(2.5rem, 6vw, 4.5rem);
+  --fs-xl: 2.5rem;
+  --fs-hero: clamp(3rem, 7vw, 5.5rem);
 
   /* ===== Espaciado ===== */
   --space-xs: 0.5rem;
@@ -40,9 +65,10 @@
 
   /* ===== Bordes, sombras y animación ===== */
   --radius-sm: 8px;
-  --radius-md: 12px;
-  --radius-lg: 20px;
-  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --shadow-soft: 0 8px 30px rgba(180, 120, 160, 0.15);
   --transition: 200ms ease;
 
   /* ===== Layout ===== */

@@ -41,7 +41,8 @@ select {
 
 /* ===== Estilos base (¡tu reto!) ===== */
 body {
-  background-color: var(--color-bg);
+  background: linear-gradient(135deg, var(--color-bg), var(--color-bg-alt));
+  background-attachment: fixed;
   color: var(--color-text);
   font-family: var(--font-body);
   line-height: 1.6;
