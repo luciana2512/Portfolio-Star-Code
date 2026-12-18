@@ -66,3 +66,21 @@ a {
 .brand {
   color: var(--color-accent);
 }
+/* ===== Layout ===== */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+
+.section {
+  padding: var(--space-xl) 0;
+  min-height: 80vh; /* TEMPORAL: quitar cuando las secciones tengan contenido */
+}
+
+/* ===== Accesibilidad: foco visible al navegar con teclado ===== */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
+}
