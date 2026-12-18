@@ -69,9 +69,10 @@ a {
 }
 /* ===== Layout ===== */
 .container {
+  width: 100%;
   max-width: var(--max-width);
-  margin: 0 auto;
-  padding: 0 var(--space-md);
+  margin-inline: auto;
+  padding-inline: var(--space-sm);
 }
 
 .section {

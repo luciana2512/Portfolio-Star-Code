@@ -18,5 +18,5 @@ export const skills = {
   ],
   basic: ['C++', 'C', 'R'],
   learning: ['React', 'FastAPI', 'PostgreSQL'],
-  next: ['Power BI', 'Más frameworks'],
+    next: ['Power BI', 'Tableau', 'Pandas', 'Machine learning básico', 'TypeScript'],
 }
