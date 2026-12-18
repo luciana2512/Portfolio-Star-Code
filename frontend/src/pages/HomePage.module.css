@@ -1,11 +1,14 @@
 .hero {
+  position: relative;
   display: flex;
   align-items: center;
-  min-height: calc(100vh - 90px);
-  padding: var(--space-xl) 0;
+  min-height: calc(100svh - var(--navbar-height));
+  padding: var(--space-md) 0 clamp(120px, 24vh, 240px);
 }
 
 .inner {
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
@@ -55,9 +58,9 @@
 }
 
 .visual {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  width: 125%;          /* más ancho que su columna */
+  max-width: 760px;
+  margin-left: -15%;    /* se corre hacia la izquierda, acercándose al texto */
 }
 
 @media (max-width: 768px) {
@@ -66,7 +69,8 @@
   }
 
   .visual {
-  max-width: 300px;
-  margin-inline: auto;
-}
+    width: 100%;
+    max-width: 420px;
+    margin-inline: auto;
+  }
 }

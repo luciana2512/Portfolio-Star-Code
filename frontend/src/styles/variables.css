@@ -72,4 +72,5 @@
 
   /* ===== Layout ===== */
   --max-width: 1200px;
+  --navbar-height: 86px;
 }

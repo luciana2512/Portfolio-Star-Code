@@ -1,7 +1,7 @@
 .wrapper {
   position: relative;
   width: 100%;
-  max-width: 520px;
+  max-width: 640px;
   margin-inline: auto;
 }
 
@@ -9,9 +9,6 @@
   display: block;
   width: 100%;
   height: auto;
-  overflow: visible;
-  filter: drop-shadow(0 24px 40px rgba(180, 120, 160, 0.25));
-  animation: float 8s ease-in-out infinite;
 }
 
 @keyframes float {
