@@ -1,0 +1,63 @@
+.background {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* ===== Manchas difuminadas ===== */
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.6;
+}
+
+.blobPink {
+  width: 520px;
+  height: 520px;
+  top: -160px;
+  left: -140px;
+  background: var(--note-pink);
+}
+
+.blobLavender {
+  width: 600px;
+  height: 600px;
+  top: 30%;
+  right: -200px;
+  background: var(--color-lavender);
+}
+
+.blobSky {
+  width: 460px;
+  height: 460px;
+  bottom: -160px;
+  left: 20%;
+  background: var(--color-sky);
+}
+
+/* ===== Estrellas que titilan ===== */
+.star {
+  position: absolute;
+  display: flex;
+  color: var(--color-accent);
+  animation: twinkle 4s ease-in-out infinite;
+}
+
+.star:nth-of-type(3n) {
+  color: var(--color-lavender);
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.15;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.1);
+  }
+}

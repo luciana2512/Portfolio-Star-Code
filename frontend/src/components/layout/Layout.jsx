@@ -3,6 +3,7 @@ import { Outlet, useLocation } from 'react-router-dom'
 import Navbar from './Navbar'
 import Footer from './Footer'
 import styles from './Layout.module.css'
+import Background from './Background'
 
 // Al cambiar de ruta, vuelve arriba de la página
 function ScrollToTop() {
@@ -17,14 +18,17 @@ function ScrollToTop() {
 
 function Layout() {
   return (
-    <div className={styles.app}>
-      <ScrollToTop />
-      <Navbar />
-      <main className={styles.main}>
-        <Outlet />
-      </main>
-      <Footer />
-    </div>
+    <>
+      <Background />
+      <div className={styles.app}>
+        <ScrollToTop />
+        <Navbar />
+        <main className={styles.main}>
+          <Outlet />
+        </main>
+        <Footer />
+      </div>
+    </>
   )
 }
 

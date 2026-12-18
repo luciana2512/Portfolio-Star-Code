@@ -55,7 +55,9 @@
 }
 
 .visual {
-  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 @media (max-width: 768px) {
@@ -64,6 +66,7 @@
   }
 
   .visual {
-    display: none;
-  }
+  max-width: 300px;
+  margin-inline: auto;
+}
 }

@@ -1,0 +1,62 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  margin-inline: auto;
+}
+
+.planet {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 24px 40px rgba(180, 120, 160, 0.25));
+  animation: float 8s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+/* ===== Estrellitas alrededor ===== */
+.spark {
+  position: absolute;
+  color: var(--color-accent);
+  animation: twinkle 4s ease-in-out infinite;
+}
+
+.sparkOne {
+  top: 6%;
+  left: 8%;
+}
+
+.sparkTwo {
+  bottom: 14%;
+  right: 2%;
+  color: var(--color-lavender);
+  animation-delay: 1.5s;
+}
+
+.sparkThree {
+  top: 46%;
+  left: 0;
+  animation-delay: 2.8s;
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.2;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
