@@ -86,4 +86,30 @@ export const es = {
       ],
     },
   },
+    projects: {
+    eyebrow: '// 02',
+    title: 'Mis',
+    titleAccent: 'proyectos',
+    intro:
+      'Proyectos reales, de la universidad y personales. Cada uno enlaza a su código en GitHub.',
+    filtersLabel: 'Filtrar proyectos por categoría',
+    filters: {
+      all: 'Todos',
+      data: 'Datos y optimización',
+      hardware: 'Hardware y redes',
+      mobile: 'Móvil',
+      web: 'Web',
+    },
+    status: {
+      done: 'Terminado',
+      wip: 'En progreso',
+    },
+    repoLabel: 'Ver código',
+    repoLabelFor: (title) => `Ver código de ${title}`,
+    demoLabel: 'Ver demo',
+    demoLabelFor: (title) => `Ver demo de ${title}`,
+    imageAlt: (title) => `Captura de ${title}`,
+    count: (n) => (n === 1 ? '1 proyecto' : `${n} proyectos`),
+    empty: 'Todavía no hay proyectos en esta categoría.',
+  },
 }
