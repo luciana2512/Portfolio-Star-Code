@@ -57,20 +57,8 @@
   margin-top: var(--space-lg);
 }
 
-.visual {
-  width: 125%;          /* más ancho que su columna */
-  max-width: 760px;
-  margin-left: -15%;    /* se corre hacia la izquierda, acercándose al texto */
-}
-
 @media (max-width: 768px) {
   .inner {
     grid-template-columns: 1fr;
-  }
-
-  .visual {
-    width: 100%;
-    max-width: 420px;
-    margin-inline: auto;
   }
 }

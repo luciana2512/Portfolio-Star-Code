@@ -52,13 +52,13 @@ export const es = {
           detail: 'Semestre 8',
         },
         {
-          date: '2 de diciembre de 2026',
+          date: 'Diciembre de 2026',
           title: 'Inglés, nivel C1 (avanzado)',
           place: 'Centro de Idiomas, Universidad de los Llanos',
         },
         {
           date: 'Noviembre de 2022',
-          title: 'Bachillerato',
+          title: 'Bachiller Académico',
           place: 'Colegio Adventista de Villavicencio',
         },
       ],
@@ -68,17 +68,17 @@ export const es = {
       verifyLabel: 'Verificar certificado',
       items: [
         {
-          date: '17 de junio de 2026',
+          date: 'Junio de 2026',
           title: 'Python',
-          detail: 'Curso de 8 horas',
+          place: 'Santander Open Academy',
         },
         {
-          date: '12 de junio de 2026',
+          date: 'Junio de 2026',
           title: 'Desarrollar una página web de lista de tareas interactiva',
-          detail: 'Curso de 1 hora 50 minutos',
+          place: 'IBM SkillsBuild',
         },
         {
-          date: '2 de febrero de 2026',
+          date: 'Febrero de 2026',
           title: 'Data Fundamentals',
           place: 'IBM SkillsBuild',
           url: 'https://www.credly.com/badges/c73a46b8-97b9-429d-8974-5a7dac0c7b9b',

@@ -1,4 +1,6 @@
 import StarIcon from '../ui/StarIcon'
+import Planet from '../home/Planet'
+import Hills from '../home/Hills'
 import styles from './Background.module.css'
 
 // Posiciones fijas: así las estrellas no cambian de lugar al re-dibujarse
@@ -21,6 +23,13 @@ function Background() {
       <div className={`${styles.blob} ${styles.blobPink}`} />
       <div className={`${styles.blob} ${styles.blobLavender}`} />
       <div className={`${styles.blob} ${styles.blobSky}`} />
+
+      {/* Las colinas van primero, así el planeta queda por delante */}
+      <Hills />
+
+      <div className={styles.planet}>
+        <Planet />
+      </div>
 
       {STARS.map((star, index) => (
         <span

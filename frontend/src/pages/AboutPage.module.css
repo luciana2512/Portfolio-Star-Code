@@ -1,0 +1,140 @@
+.page {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  color: var(--color-primary);
+}
+
+/* ===== Título dentro de una nube ===== */
+.title {
+  position: relative;
+  justify-self: start;
+  margin-top: var(--space-md); /* espacio para los bultos de arriba */
+  padding: 0.3em 1.1em;
+  font-size: var(--fs-xl);
+  line-height: 1.1;
+  background: var(--color-surface-solid);
+  border-radius: var(--radius-pill);
+  /* la sombra sigue la silueta completa de la nube, bultos incluidos */
+  filter: drop-shadow(0 8px 14px rgba(180, 120, 160, 0.22));
+}
+
+.title::before,
+.title::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  background: var(--color-surface-solid);
+  border-radius: 50%;
+}
+
+/* Los dos bultos de arriba */
+.title::before {
+  width: 42%;
+  height: 135%;
+  top: -48%;
+  left: 14%;
+}
+
+.title::after {
+  width: 32%;
+  height: 105%;
+  top: -32%;
+  right: 16%;
+}
+
+.accent {
+  color: var(--color-accent);
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.text {
+  display: grid;
+  gap: var(--space-sm);
+  max-width: 60ch;
+  font-size: var(--fs-lg);
+}
+
+.photo {
+  width: min(100%, 360px);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  margin-inline: auto;
+  border: 6px solid var(--color-surface-solid);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+/* ===== Subtítulos en nubes pequeñas ===== */
+.sectionTitle {
+  position: relative;
+  width: fit-content;
+  margin-top: var(--space-sm); /* espacio para los bultos de arriba */
+  margin-bottom: var(--space-md);
+  padding: 0.25em 0.9em;
+  font-size: var(--fs-lg);
+  background: var(--color-surface-solid);
+  border-radius: var(--radius-pill);
+  filter: drop-shadow(0 6px 10px rgba(180, 120, 160, 0.2));
+}
+
+.sectionTitle::before,
+.sectionTitle::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  background: var(--color-surface-solid);
+  border-radius: 50%;
+}
+
+.sectionTitle::before {
+  width: 38%;
+  height: 120%;
+  top: -42%;
+  left: 14%;
+}
+
+.sectionTitle::after {
+  width: 28%;
+  height: 95%;
+  top: -28%;
+  right: 16%;
+}
+
+/* ===== Cuadro semitransparente que envuelve cada lista ===== */
+.panel {
+  padding: var(--space-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-soft);
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+}
+
+@media (max-width: 768px) {
+  .intro,
+  .columns {
+    grid-template-columns: 1fr;
+  }
+
+  .photo {
+    order: -1;
+    max-width: 260px;
+  }
+}

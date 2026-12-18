@@ -38,6 +38,24 @@
   background: var(--color-sky);
 }
 
+/* ===== Planeta de fondo (en todas las páginas) ===== */
+.planet {
+  position: absolute;
+  top: 50%;
+  right: -8%;
+  width: min(72vw, 860px);
+  opacity: 1; /* opaco: las colinas no se ven a través */
+  transform: translateY(-50%);
+}
+
+@media (max-width: 768px) {
+  .planet {
+    right: -35%;
+    width: 130vw;
+    opacity: 1;
+  }
+}
+
 /* ===== Estrellas que titilan ===== */
 .star {
   position: absolute;
