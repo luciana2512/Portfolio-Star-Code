@@ -1,5 +1,6 @@
 export const profile = {
   name: 'Luciana A. Belandria A.',
+  firtsname: 'Luciana',
   email: 'lucianabelandria@gmail.com',
   social: {
     github: 'https://github.com/luciana2512',
